@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Axelux Store Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2>Axelux Store</h2>
+  <div class="user-info">
+    <span class="user-name">Tamu</span>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- LOGIN -->
+  <div class="content-card content-3d">
+    <h3>Login</h3>
+    <form id="login-form">
+      <input id="username" placeholder="username">
+      <input id="password" type="password" placeholder="password">
+      <button class="btn-login">Login</button>
+    </form>
+    <p style="font-size:12px;">
+      owner / owner123<br>
+      admin / admin123
+    </p>
+  </div>
+
+  <!-- ADMIN PANEL -->
+  <div id="admin-panel" class="content-card content-3d" style="display:none;">
+    <h3><i class="fas fa-user-shield"></i> Admin Panel</h3>
+    <input id="edit-product-name" placeholder="Nama produk">
+    <input id="edit-product-price" placeholder="Harga produk">
+    <button id="save-product" class="btn-login">Update Produk</button>
+  </div>
+
+  <!-- PRODUK -->
+  <div class="content-card content-3d">
+    <h3>Produk</h3>
+    <div id="products"></div>
+  </div>
+
+  <!-- TESTIMONI -->
+  <div class="content-card content-3d">
+    <h3>Testimoni</h3>
+
+    <input id="testi-name" placeholder="Nama">
+    <textarea id="testi-text" placeholder="Tulis testimoni"></textarea>
+    <button id="send-testi" class="btn-login">Kirim</button>
+
+    <div id="testi-list"></div>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+<script src="realtime.js"></script>
+</body>
+</html>
